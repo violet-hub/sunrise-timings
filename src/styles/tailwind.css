@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom Colors */
+  --color-cosmic-black: #0a0a0f;
+  --color-deep-space: #1a1a2e;
+  --color-twilight-purple: #4a3f6b;
+  --color-sunrise-orange: #ff6b35;
+  --color-golden-yellow: #ffc947;
+  --color-dawn-pink: #ff8fab;
+  --color-horizon-blue: #4cc9f0;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b8b8d0;
+  
+  /* Font Families */
+  --font-family-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-family-body: 'Inter', system-ui, sans-serif;
+  --font-family-mono: 'JetBrains Mono', monospace;
+}
